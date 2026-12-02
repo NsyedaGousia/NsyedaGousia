@@ -10,7 +10,7 @@
 
 ### 👩‍💻 About Me
 - 🎯 Interested in Software Development and IT opportunities.
-- 🌱 Learning Python, AWS, Linux, and Data Structures.
+- 🌱 Focused on Python Development, Cloud Computing, AWS, Linux, Data Structures and building real-world applications.
 - 🔭 Working on improving my programming and problem-solving skills.
 - 💡 Interested in exploring new technologies.
 - 🤝 Open to learning and collaborating on projects.
@@ -63,4 +63,4 @@
 - Email: gousiya.banu11ns@gmail.com
 
 ---
-⭐ *"Learning every day, growing with every project."*
+⭐ *Learning every day, growing with every project.*
