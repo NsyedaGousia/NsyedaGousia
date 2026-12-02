@@ -1,16 +1,66 @@
-## Hi there 👋
+# Hi, I'm Gousiya! 👋
 
-<!--
-**NsyedaGousia/NsyedaGousia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | AI & ML Graduate | Python Developer
 
-Here are some ideas to get you started:
+🎓 BE in Artificial Intelligence and Machine Learning (2025)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Python, Cloud Computing, and Software Development.
+
+🚀 Currently working on improving my technical skills and building practical projects.
+
+### 👩‍💻 About Me
+- 🎯 Interested in Software Development and IT opportunities.
+- 🌱 Learning Python, AWS, Linux, and Data Structures.
+- 🔭 Working on improving my programming and problem-solving skills.
+- 💡 Interested in exploring new technologies.
+- 🤝 Open to learning and collaborating on projects.
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C
+- C++
+
+**Web Technologies**
+- HTML
+- CSS
+- Flask
+
+**Database**
+- MySQL
+- SQLite
+
+**Cloud & Tools**
+- AWS
+- Linux
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+
+**Libraries**
+- NumPy
+- OpenCV
+- Pandas
+
+### 📂 Projects
+
+- Automated Traffic Management System using YOLOv3
+- Facial Recognition System using OpenCV and CNN
+- Rent Calculator Dashboard using Flask
+
+### 📜 Certifications
+- AWS Certified Cloud Practitioner
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+
+### 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/gousiya-banu-854253344
+- Email: gousiya.banu11ns@gmail.com
+
+---
+⭐ *"Learning every day, growing with every project."*
